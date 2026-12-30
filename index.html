@@ -56,13 +56,15 @@ ol{padding:0;margin:26px 0 30px;list-style:none;display:grid;gap:20px}
 li b{display:block;font:500 23px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}li{color:#cfccc2;max-width:56ch}
 .keys{display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 18px;margin:26px 0 0;align-items:center}
 dt{font:500 18px "Barlow Condensed",sans-serif;background:var(--night);border-bottom:2px solid #000;padding:3px 11px;justify-self:start;border-radius:4px}dd{margin:0}
+.new{padding-block:clamp(48px,7vw,96px) 0}.new p{color:#cfccc2;margin-top:12px}
+.notes{columns:2;column-gap:6vw;margin-top:34px}.notes div{break-inside:avoid;margin-bottom:34px}.notes ul{margin:12px 0 0;padding:0 0 0 18px;display:grid;gap:9px}.notes li::marker{color:var(--red)}
 .need{padding-block:clamp(40px,5vw,72px)}
 .need .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:30px 5vw}.need p{color:#cfccc2;margin-top:8px}
 footer{padding-block:26px;color:var(--dim);font-size:15px}
 @media(max-width:760px){
  header{background:linear-gradient(var(--night) 38%,#0b0d1100 62%,#0b0d1100 88%,var(--night)),url(car.jpg) 88% 100%/auto 62% no-repeat}
  .hero{margin-top:0}
- .case .in,.start .in{grid-template-columns:minmax(0,1fr)}
+ .case .in,.start .in{grid-template-columns:minmax(0,1fr)}.notes{columns:1}
  .him img{aspect-ratio:1/1;object-position:46% 50%}.him::before{content:none}.him  div{position:static;max-width:none;padding:22px 18px 0}
  .grid figure:nth-child(n){grid-column:span 6}.grid figure:last-child img{aspect-ratio:16/9}
 }
@@ -71,12 +73,12 @@ footer{padding-block:26px;color:var(--dim);font-size:15px}
 </head>
 <body>
 <header>
- <nav class="in" style="width:100%;margin-block:0"><a href="#case">The case</a><a href="#places">The places</a><a href="#start">How to play</a><a href="#need">What you need</a></nav>
+ <nav class="in" style="width:100%;margin-block:0"><a href="#case">The case</a><a href="#places">The places</a><a href="#start">How to play</a><a href="#new">What's new</a><a href="#need">What you need</a></nav>
  <div class="hero in">
   <h1><small>Escape from the</small>Forest</h1>
   <p>A killer is out there. You are the only officer who came. Find 5 pieces of evidence before 3&nbsp;AM, and get back to your car.</p>
   <a class="get" href="#start">Download for Windows</a>
-  <p class="under" style="margin-bottom:0">Development build 1.2, free, about 970 MB. You need the password to open it.</p>
+  <p class="under" style="margin-bottom:0">Development build 1.3, free, about 1.2 GB. You need the password to open it.</p>
  </div>
 </header>
 
@@ -111,8 +113,21 @@ footer{padding-block:26px;color:var(--dim);font-size:15px}
  <a class="get" href="#start">Download for Windows</a></div>
  <div><h2>Controls</h2>
  <dl class="keys">
-  <dt>W A S D</dt><dd>Walk</dd><dt>Left Shift</dt><dd>Run, or hold your breath while hiding</dd><dt>Left Ctrl</dt><dd>Crouch</dd><dt>Space</dt><dd>Jump</dd><dt>E</dt><dd>Pick up, use, hide, open and close doors</dd><dt>F</dt><dd>Flashlight</dd><dt>R</dt><dd>Load a new battery</dd><dt>T</dt><dd>Police radio, to ask dispatch for the nearest place</dd><dt>B</dt><dd>Put on a bandage</dd><dt>Tab</dt><dd>Open the case file</dd><dt>Right mouse</dt><dd>Zoom in</dd><dt>Mouse</dt><dd>Turn round a piece of evidence you have picked up</dd><dt>Esc</dt><dd>Pause</dd>
+  <dt>W A S D</dt><dd>Walk</dd><dt>Left Shift</dt><dd>Run, or hold your breath while hiding</dd><dt>Left Ctrl</dt><dd>Crouch</dd><dt>Space</dt><dd>Jump</dd><dt>E</dt><dd>Pick up, use, hide, open and close doors</dd><dt>F</dt><dd>Flashlight</dd><dt>R</dt><dd>Load a new battery</dd><dt>T</dt><dd>Police radio, to ask dispatch for the nearest place</dd><dt>M</dt><dd>Paper map</dd><dt>Q</dt><dd>Look at your watch</dd><dt>B</dt><dd>Put on a bandage</dd><dt>Tab</dt><dd>Open the case file</dd><dt>Right mouse</dt><dd>Zoom in</dd><dt>Mouse</dt><dd>Turn round a piece of evidence you have picked up</dd><dt>Esc</dt><dd>Pause</dd><dt>Controller</dt><dd>Xbox and PlayStation controllers work too</dd>
  </dl></div>
+</div></section>
+
+<section class="new" id="new"><div class="in">
+ <h2>What's new in 1.3</h2>
+ <p>The biggest update so far: a map, a watch, bear traps, controller support, and a John who looks angrier the more you find.</p>
+ <div class="notes">
+  <div><h3>New in the forest</h3><ul><li>Bear traps lie off the trails. Step into one and you have to pull your leg free, and you will bleed.</li><li>Five abandoned camps stand around the lake, with tents, bags and blood that was left behind. There are old fishing rods along the shore too.</li><li>A payphone stands at the crossroads. If it rings, you can pick it up.</li><li>Old, mossy fences line parts of the trails, so it's harder to get lost.</li><li>There is a new welcome sign and a visitor map at the entrance.</li><li>There is more to find for those who look around. We won't say what.</li></ul></div>
+  <div><h3>John</h3><ul><li>His face shows how he feels: blank at first, and angrier with every piece of evidence you find.</li><li>He climbs over fences and logs, and goes round open doors or pushes them aside.</li><li>When he disappears while you are looking at him, everything goes black for a moment.</li><li>He is taller, and he should get stuck less at the lake cabin.</li><li>The music only starts once you have clearly seen him.</li></ul></div>
+  <div><h3>Hiding</h3><ul><li>You can hide anywhere John can't see you, not only in the marked places. If he can see your head, you aren't hidden.</li><li>You get more time to hide before he comes in.</li><li>When he comes close, hold your breath, or he will find you.</li></ul></div>
+  <div><h3>You</h3><ul><li>You have a body: look down and you see your uniform, your legs and your boots. Your shadow holds what you hold.</li><li>A paper map (M) shows the places to search and crosses off the ones you have visited. It doesn't show where you are.</li><li>A digital watch (Q) replaces the clock on the screen.</li><li>The bandage animation is new, and its display sits at the bottom of the screen.</li><li>Xbox and PlayStation controllers work, with their own button prompts and vibration.</li></ul></div>
+  <div><h3>Picture and sound</h3><ul><li>The main menu has its own music.</li><li>Rain and splashes leave drops on the screen, and rain gathers on your watch.</li><li>The flashlight and lanterns have new standard settings, and bushes no longer dim the beam so much.</li><li>Closed buildings are properly dark, and walking in from outside looks smoother.</li><li>The drive at the start fades in.</li><li>The game runs faster around the watchtower.</li></ul></div>
+  <div><h3>Fixed</h3><ul><li>The volume no longer jumps back to full after a blackout.</li><li>Rain no longer falls through some of the roofs.</li><li>Shadows and moonlight no longer flicker when you zoom in.</li><li>You can stand up on the watchtower stairs, and its door opens outwards.</li><li>Doorways and steps have more room, and the swing at the summer camp is solid.</li><li>Footsteps with nobody there no longer play inside the buildings.</li></ul></div>
+ </div>
 </div></section>
 
 <section class="need" id="need"><div class="in">
@@ -120,7 +135,7 @@ footer{padding-block:26px;color:var(--dim);font-size:15px}
  <div><h3>If it runs slowly</h3><p>Open Settings in the main menu and lower Quality. The game starts on the highest one. You can turn off the rain and thunder there too.</p></div>
  <div><h3>Before you play</h3><p>The game has jump scares, blood, violence and flashing lights.</p></div>
 </div></section>
-<footer><div class="in">Escape from the Forest. Development build 1.2, 27 December 2026. Things may still break or change.</div></footer>
+<footer><div class="in">Escape from the Forest. Development build 1.3, 30 December 2026. Things may still break or change.</div></footer>
 <script>
 {
  // On GitHub Pages the address says whose page this is, and the newest release there holds the game.
